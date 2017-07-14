@@ -10,36 +10,63 @@ The GPRS/GSM Shield is compatible with all boards which have the same form facto
 ![1](https://www.elecrow.com/wiki/images/thumb/6/66/GPRS_shield_v1.0.jpg/500px-GPRS_shield_v1.0.jpg)
 
 Features:
+
 Quad-Band 850 / 900/ 1800 / 1900 MHz - would work on GSM networks in all countries across the world.
+
 GPRS multi-slot class 10/8
+
 GPRS mobile station class B
+
 Compliant to GSM phase 2/2+
+
 Class 4 (2 W @ 850 / 900 MHz)
+
 Class 1 (1 W @ 1800 / 1900MHz)
+
 Control via AT commands - Standard Commands: GSM 07.07 & 07.05 | Enhanced Commands: SIMCOM AT Commands.
-Short Message Service - so that you can send and receive small amounts of data over the network (ASCII or raw hexadecimal).
+
+Short Message Service - so that you can send and receive small amounts of data over the network (ASCII or raw 
+hexadecimal).
+
 Embedded TCP/UDP stack - allows you to upload data to a web server.
+
 RTC supported.
+
 Selectable serial port.
+
 2 in 1 headsetjack
+
 Low power consumption - 1.5mA(sleep mode)
+
 Industrial Temperature Range - -40ÃÂ°C to +85 ÃÂ°C
 
 Application Ideas
+
 M2M (Machine 2 Machine) Applicatoions - To transfer control data using SMS or GPRS between two machines located at two different factories.
+
 Remote control of appliances - Send SMS while you are at your office to turn on or off your washing machine at home.
+
 Remote Weather station or a Wireless Sensor Network - Mate it with [Crowduino v1.0|Crowduino v1.0] and create a sensor node capable of transferring sensor data (like from a weather station - temperature, humidity etc.) to a web server (like pachube.com).
+
 Vehicle Tracking System - Couple the GPRS Shield with an Arduino and GPS module and install it in your car and publish your location live on the internet. Can be used as a automotive burglar alarm.
 
 Cautions:
+
 Make sure your SIM card is unlocked.
-The product is provided as is without an insulating enclosure.Please observe ESD precautions specially in dry (low humidity) weather.
+
+The product is provided as is without an insulating enclosure.Please observe ESD precautions specially in dry (low 
+humidity) weather.
+
 The factory default setting for the GPRS Shield UART is 19200 bps 8-N-1.(Can be changed using AT commands).
 
 Specifications:
+
 Voltage(v)  min:4.8 ,max:5.2 ,typical:5.0.
+
 Current(mA)  max:450, typical:50.
+
 Dimension(with antenna)：110X58X19 mm.
+
 Net Weight：47±2 g.
 
 Interface Function:
@@ -47,46 +74,83 @@ Interface Function:
 ![2](https://www.elecrow.com/wiki/images/thumb/c/c5/GPRS_Shield_interface.png/600px-GPRS_Shield_interface.png)
 
 Power select-select the power supply for GPRS shield(external power or 5vof arduino).
+
 Power jack-connected to external antenna.
+
 Antenna interface-connected to external antenna.
+
 Serial port select-select either software serial port or hareware serial port to be connected to GPRS Shield.
+
 Hardware Serial - D0/D1 of Arduino/Crowduino/Seeeduino
+
 Software serial - D7/D8 of Arduino/Crowduino/Seeeduino only
+
 Status LED - tell whether the power of SIM900 is on
+
 Net light - tell the status about SIM900 linking to the net
+
 UART of SIM900 - UART pins breakout of SIM900
+
 Microphone - to answer the phone call
+
 Speaker - to answer the phone call
+
 GPIO,PWM and ADC of SIM900 - GPIO,PWM and ADC pins breakout of SIM900
+
 Power key - power up and down for SIM900
 
 Pins usage on Arduino:
+
 D0 - Unused if you select hardware serial port to communicate with GPRS Shield
+
 D1 - Unused if you select hardware serial port to communicate with GPRS Shield
+
 D2 - Unused
+
 D3 - Unused
+
 D4 - Unused
+
 D5 - Unused
+
 D6 - Unused
+
 D7 - Used if you select software serial port to communicate with GPRS Shield
+
 D8 - Used if you select software serial port to communicate with GPRS Shield
+
 D9 - Used for software control the power up or down of the SIM900
+
 D10 - Unused
+
 D11 - Unused
+
 D12 - Unused
+
 D13 - Unused
+
 D14(A0) - Unused
+
 D15(A1) - Unused
+
 D16(A2) - Unused
+
 D17(A3) - Unused
+
 D18(A4) - Unused
+
 D19(A5) - Unused
 
+
 Light Status:
+
 LED	                         Status	                    Function
+
 Power-on indicator(Green)       Off                        Power of GPRS Shield is off
                                 On	                   Power of GPRS Shield is on
+
 Status Indicator(Red)	        Off	                   Power off
+
                                 On	                   Power on
 Net indicator(Green)	        Off	                   SIM900 is not working
                                64ms On/800ms Off	   SIM900 does not find the network
@@ -94,10 +158,12 @@ Net indicator(Green)	        Off	                   SIM900 is not working
                                64ms On/300ms Off	   GPRS communication
 
 Usage:
+
 Hardware installation
 Insert an unlocked SIM card to SIM Card Holder - 6 Pin Holder for SIM Cards. Both 1.8 volts and 3.0 volts SIM Cards are supported by SIM900 - the SIM card voltage type is automatically detected.
 
-![3](https://www.elecrow.com/wiki/images/thumb/f/fc/Inserting_the_SIM_Card_into_the_holder1.jpg/200px-Inserting_the_SIM_Card_into_the_holder1.jpg)
+![3](https://www.elecrow.com/wiki/images/thumb/f/fc/Inserting_the_SIM_Card_into_the_holder1.jpg/200px-
+Inserting_the_SIM_Card_into_the_holder1.jpg)
 
 ![4](https://www.elecrow.com/wiki/images/thumb/c/c8/Inserting_the_SIM_Card_into_the_holder2.jpg/200px-Inserting_the_SIM_Card_into_the_holder2.jpg)
 
